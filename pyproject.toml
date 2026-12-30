@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deskline-quickbooks-desktop"
+version = "0.1.0"
+description = "Python client for the Deskline QuickBooks Desktop API: real-time records, reports, and hosted connect for QuickBooks Desktop and Enterprise."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Deskline LLC", email = "aidansowa@deskline.dev" },
+]
+keywords = ["quickbooks", "quickbooks-desktop", "quickbooks-enterprise",
+            "qbd", "qbdt", "qbe", "qbwebconnector", "quickbooks-api",
+            "quickbooks-sync", "mcp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://deskline.dev"
+Documentation = "https://deskline.dev/docs"
+Repository = "https://github.com/aidansowa/quickbooks-desktop-python"
+Issues = "https://github.com/aidansowa/quickbooks-desktop-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+deskline_quickbooks = ["py.typed"]
